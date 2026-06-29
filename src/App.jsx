@@ -1,4 +1,5 @@
 import { Routes, Route ,Navigate} from "react-router-dom";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 import Header from './header'
 import Home from './pages/home'
@@ -19,7 +20,8 @@ function App(){
          </Routes>
   </div>
     <Footer/>
-  </div>    
+  </div>
+  <SpeedInsights />
   </>)
 
 }
